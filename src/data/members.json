@@ -156,8 +156,20 @@
     "bio": "To be professional."
   },
   {
+    "login": "daybreak10086",
+    "name": "einstein",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
     "login": "Elessar2077",
     "name": "Elessar2077",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "fhch224",
+    "name": "fhch224",
     "role": "MEMBER",
     "bio": ""
   },
@@ -206,6 +218,12 @@
   {
     "login": "heiyachou",
     "name": "heiyachou",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "hello-slg",
+    "name": "😋",
     "role": "MEMBER",
     "bio": ""
   },
@@ -300,8 +318,32 @@
     "bio": "Left nothing behind"
   },
   {
+    "login": "liying-dot",
+    "name": "liying-dot",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "ljm12914",
+    "name": "LJM12914",
+    "role": "MEMBER",
+    "bio": "An undergraduate, a C++ memory leaker, and a toilet paper producer.\r\n@cherryridge / @labloom-dev / @vestige-lixue / @openink / @aoo-lang"
+  },
+  {
     "login": "llj123456789",
     "name": "Aboy",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "lmy218",
+    "name": "lmy218",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "look-back-lysj",
+    "name": "流影似景",
     "role": "MEMBER",
     "bio": ""
   },
@@ -314,6 +356,12 @@
   {
     "login": "Lxy-RRR",
     "name": "Rafalee",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "LzuMxn",
+    "name": "LzuMxn",
     "role": "MEMBER",
     "bio": ""
   },
@@ -342,10 +390,28 @@
     "bio": "Hello Github! @fyscu"
   },
   {
+    "login": "nini5989",
+    "name": "nini5989",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
     "login": "oldplum",
     "name": "Stanley Lee",
     "role": "MEMBER",
     "bio": "Just like the stars in the sky, \r\nnever alone and always bright."
+  },
+  {
+    "login": "pan-gg",
+    "name": "pan",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "purpleintelligence",
+    "name": "ZZZZRui",
+    "role": "MEMBER",
+    "bio": ""
   },
   {
     "login": "REflectionIso",
@@ -354,8 +420,26 @@
     "bio": ""
   },
   {
+    "login": "RimuruCaT",
+    "name": "RimuruCaT",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
     "login": "rlxc4",
     "name": "Feng Yang",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "RowLingSilence",
+    "name": "RowLing",
+    "role": "MEMBER",
+    "bio": "Just a stupid student.Servant of cats.Anime enthusiast."
+  },
+  {
+    "login": "Sans-Richard",
+    "name": "sxy",
     "role": "MEMBER",
     "bio": ""
   },
@@ -374,6 +458,18 @@
   {
     "login": "seven77-caiji",
     "name": "seven77-caiji",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "sfda316-star",
+    "name": "jcyang0116",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "shaowen-hao",
+    "name": "shaowen-hao",
     "role": "MEMBER",
     "bio": ""
   },
@@ -406,6 +502,12 @@
     "name": "gnahz",
     "role": "MEMBER",
     "bio": "student of scu"
+  },
+  {
+    "login": "Tangerin65",
+    "name": "Tangerin",
+    "role": "MEMBER",
+    "bio": ""
   },
   {
     "login": "tangyidadawang",
@@ -444,6 +546,12 @@
     "bio": ""
   },
   {
+    "login": "tsukinomit",
+    "name": "A ristocracy",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
     "login": "tt619252615",
     "name": "tt619252615",
     "role": "MEMBER",
@@ -458,6 +566,12 @@
   {
     "login": "Wall-Leg-Sao-Gun",
     "name": "Wall-Leg-Sao-Gun",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "White-Wolf-233",
+    "name": "White_Wolf_233",
     "role": "MEMBER",
     "bio": ""
   },
@@ -478,6 +592,12 @@
     "name": "Wu Yifei",
     "role": "MEMBER",
     "bio": "I am a college student at Sichuan University interested in computer science."
+  },
+  {
+    "login": "Xiongsh2007",
+    "name": "Xiongsh2007",
+    "role": "MEMBER",
+    "bio": ""
   },
   {
     "login": "xyjyuechu",
@@ -516,10 +636,28 @@
     "bio": ""
   },
   {
+    "login": "yttrium720311",
+    "name": "yttrium720311",
+    "role": "MEMBER",
+    "bio": ""
+  },
+  {
+    "login": "yuhaolin-79",
+    "name": "Haolin Yu",
+    "role": "MEMBER",
+    "bio": "I am Haolin Yu, a student in Sichuan University. I'm major in CS. I'm eager to learn on Github and contribute my ideas to this community."
+  },
+  {
     "login": "ZJH2O",
     "name": "Jianhao Zhang",
     "role": "MEMBER",
     "bio": "Sichuan University, major in CS"
+  },
+  {
+    "login": "zmFfFww",
+    "name": "ᯤ",
+    "role": "MEMBER",
+    "bio": ""
   },
   {
     "login": "Zyx-SCU",
